@@ -72,4 +72,4 @@ The dashboard uses the summary files in `data/processed`, so you can run it with
 
 Data: Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data was cleaned and summarized for this project.
 
-Built with AI coding assistance (Claude).
+
