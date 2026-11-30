@@ -18,7 +18,8 @@ Of 2,572 new customers, **39.2% bought again within 90 days**. Customers whose f
 The 31+ group also returned more often than the 1-5 group when I:
 - left out first orders with 24 or more units of any product (a rough check for bulk buyers)
 - included only UK customers
-- included only first purchases from December 1, 2010, so there were at least 12 months of earlier data
+- included only first purchases from December 1, 2010, so there were at least 12 months of earlier data to choose from
+  
 
 ## Recommendation
 
